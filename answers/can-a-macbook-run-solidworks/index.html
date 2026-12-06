@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can a MacBook Run SolidWorks? Engineering Guide (2026)</title>
+<meta name="description" content="No native macOS app exists for SolidWorks. See the 3 ways engineering students run it, real RAM/storage limits, and better Windows picks.">
+<link rel="canonical" href="https://rigmatch.pages.dev/answers/can-a-macbook-run-solidworks/">
+<meta property="og:title" content="Can a MacBook Run SolidWorks? Engineering Guide (2026)">
+<meta property="og:description" content="No native macOS app exists for SolidWorks. See the 3 ways engineering students run it, real RAM and storage limits, and Windows laptop options.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rigmatch.pages.dev/answers/can-a-macbook-run-solidworks/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Can a MacBook Run SolidWorks? Options for Engineering Students",
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "author": {"@type": "Organization", "name": "RigMatch"},
+      "publisher": {"@type": "Organization", "name": "RigMatch"},
+      "mainEntityOfPage": "https://rigmatch.pages.dev/answers/can-a-macbook-run-solidworks/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Finder", "item": "https://rigmatch.pages.dev/"},
+        {"@type": "ListItem", "position": 2, "name": "Can a MacBook Run SolidWorks?", "item": "https://rigmatch.pages.dev/answers/can-a-macbook-run-solidworks/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does SolidWorks have a native Mac version?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. SOLIDWORKS is built for Windows 11 64-bit only and does not offer a native macOS installer."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use Boot Camp on an M1, M2, M3, M4, or M5 MacBook for SolidWorks?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. Boot Camp does not exist on Apple Silicon Macs, and Dassault Systemes explicitly lists Apple Mac Boot Camp as unsupported."}
+        },
+        {
+          "@type": "Question",
+          "name": "How much RAM do I need to run SolidWorks in Parallels on a Mac?",
+          "acceptedAnswer": {"@type": "Answer", "text": "SOLIDWORKS requires at least 16GB of RAM and recommends 32GB. Because Parallels splits memory between macOS and the Windows 11 virtual machine, 16GB Macs often feel cramped; 24GB or 32GB is much safer."}
+        },
+        {
+          "@type": "Question",
+          "name": "Should I return a MacBook if I am starting Mechanical or Civil Engineering?",
+          "acceptedAnswer": {"@type": "Answer", "text": "If you are still inside the return window and your degree uses SolidWorks, ANSYS, or Revit heavily, swapping to a Windows laptop with a dedicated NVIDIA RTX GPU removes virtual machine headaches and subscription costs."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I keep my MacBook and use university lab computers instead?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes, if your campus provides 24-hour CAD labs or fast remote desktop access (like Citrix or Horizon) to Windows workstations, though working offline in dorms or study groups is harder."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#0b0d10;--s1:#111419;--s2:#161a20;--line:#232830;--line2:#2f353e;--ink:#e9ecef;--soft:#9aa3ad;--dim:#6f7782;--acc:#4c8dff;--ok:#3ecf8e;--warn:#f5a524}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Geist,Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.18;margin:0;font-weight:600;letter-spacing:-.02em}
+.wrap{max-width:880px;margin:0 auto;padding:0 max(4vw,16px)}
+.top{position:sticky;top:0;z-index:5;background:rgba(11,13,16,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{max-width:1240px;display:flex;align-items:center;gap:24px;flex-wrap:wrap;min-height:60px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:18px;text-decoration:none;color:var(--ink)}
+.logo svg{width:22px;height:22px}
+.top nav{display:flex;gap:4px;flex-wrap:wrap;flex:1}
+.top nav a{text-decoration:none;padding:9px 11px;border-radius:7px;font-size:14px;color:var(--soft)}
+.top nav a:hover{color:var(--ink);background:var(--s2)}
+main{padding:36px 0 64px}
+.crumb{font-size:13px;color:var(--dim);margin-bottom:10px}
+.crumb a{color:var(--soft);text-decoration:none}
+.crumb a:hover{color:var(--ink)}
+h1{font-size:clamp(28px,4vw,42px);margin-bottom:10px}
+.meta{font-size:14px;color:var(--dim);margin-bottom:22px}
+.verdict{background:var(--s1);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:12px;padding:18px 20px;margin-bottom:28px}
+.verdict p{margin:0;color:var(--ink)}
+h2{font-size:24px;margin:36px 0 12px}
+h3{font-size:17px;margin:20px 0 8px}
+p,li{color:var(--soft)}
+a{color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin:16px 0}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card .k{font-size:12px;color:var(--dim);display:block;margin-bottom:4px}
+.card h3{margin:0 0 6px;font-size:16px}
+.card p{margin:0 0 12px;font-size:14.5px}
+.shops{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.shops a{display:flex;align-items:center;justify-content:center;min-height:40px;padding:6px 8px;border-radius:7px;text-decoration:none;font-size:13px;font-weight:500;border:1px solid var(--line2);color:var(--ink)}
+.shops a:hover{background:var(--s2)}
+.shops a.amz{grid-column:1/-1;background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.shops a.amz:hover{background:#3b7cf0}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border-radius:8px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;margin-top:8px}
+.cta:hover{background:#3b7cf0}
+.warn{background:rgba(245,165,36,.08);border:1px solid rgba(245,165,36,.35);border-radius:10px;padding:14px 16px;margin:18px 0;font-size:14.5px;color:var(--ink)}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}
+th{font-size:12px;color:var(--dim);font-weight:500}
+td{color:var(--soft)}
+td:first-child{color:var(--ink);font-weight:500}
+details{background:var(--s1);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;color:var(--ink)}
+details p{margin:10px 0 0;font-size:15px}
+.fine{font-size:13px;color:var(--dim);margin-top:14px}
+footer{border-top:1px solid var(--line);padding:28px 0 36px;background:var(--s1);font-size:14px;color:var(--dim)}
+footer .wrap{max-width:1240px;display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
+footer a{color:var(--soft);text-decoration:none}footer a:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="/"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="13" rx="2" stroke="#4c8dff" stroke-width="2"/><path d="M8 21h8M12 17v4" stroke="#e9ecef" stroke-width="2" stroke-linecap="round"/><path d="M7 12l3-3 2 2 4-4" stroke="#e9ecef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>RigMatch</a>
+  <nav><a href="/">Finder</a><a href="/#mechanical-engineering">Mechanical Eng.</a><a href="/#civil-engineering">Civil Eng.</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
+</div></header>
+
+<main><div class="wrap">
+  <div class="crumb"><a href="/">Finder</a> · Guides · Engineering</div>
+  <h1>Can a MacBook Run SolidWorks? Options for Engineering Students</h1>
+  <p class="meta">Last updated: 6 December 2026 · Built for Mechanical, Civil, Electrical, and Aerospace students</p>
+
+  <div class="verdict">
+    <p><strong>Short answer: Not natively.</strong> SOLIDWORKS is a Windows-only desktop program and has no macOS version. If you already own a MacBook, you have three options: run Windows 11 inside <strong>Parallels Desktop</strong> (officially supported as a hypervisor, best with 24GB–32GB RAM and 1TB storage), use <strong>university CAD lab computers or remote desktop</strong>, or—if you are still inside your return window or haven't bought yet—get a <strong>Windows laptop with a dedicated NVIDIA RTX graphics card</strong>.</p>
+  </div>
+
+  <h2>Problems students run into with MacBooks and CAD</h2>
+  <p>Every semester, engineering students run into the same surprises after buying a sleek MacBook for classes:</p>
+  <ul>
+    <li><strong>Buying a MacBook first, then discovering SolidWorks is required:</strong> Students buy a MacBook for general classes and then find out mid-semester that their CAD course needs SolidWorks, forcing a scramble between Parallels or returning the laptop (<a href="https://discussions.apple.com/thread/254032702" target="_blank" rel="noopener">Apple Discussions thread</a>).</li>
+    <li><strong>Regretting macOS in engineering programs:</strong> University engineering forums regularly warn incoming freshmen that Windows-only tools (SolidWorks, ANSYS, Revit, ETABS, and specific lab utilities) make a Mac inconvenient even when a few classes work fine on macOS (<a href="https://lr.vern.cc/r/Purdue/comments/1c0t9sv/" target="_blank" rel="noopener">Purdue engineering discussion</a>).</li>
+    <li><strong>Running out of SSD space for Windows + VM images:</strong> A 256GB or 512GB MacBook fills up fast once you install macOS, a Windows 11 virtual machine, SolidWorks, and CAD assembly files, pushing some buyers toward a second computer (<a href="https://discussions.apple.com/thread/7941797" target="_blank" rel="noopener">Apple Discussions storage case</a>).</li>
+    <li><strong>Realizing the wrong laptop was bought near the 14-day return cutoff:</strong> Students buying ultrabooks or Surface laptops with thin specs worry mid-return-window whether CAD and heavy apps will survive upper-year modules (<a href="https://forums.tomsguide.com/threads/should-i-return-my-surface-laptop.432879" target="_blank" rel="noopener">Tom's Guide return thread</a>).</li>
+  </ul>
+
+  <h2>What SOLIDWORKS officially supports (and what breaks)</h2>
+  <p>Before spending money on software licenses, check the official requirements from Dassault Systèmes, Microsoft, and Parallels:</p>
+  <ul>
+    <li><strong>No native macOS version, no Boot Camp:</strong> The <a href="https://www.solidworks.com/support/system-requirements" target="_blank" rel="noopener">official SOLIDWORKS system requirements</a> require 64-bit Windows 11 or Windows 10 on an x86_64 CPU. Apple Boot Camp is explicitly unsupported—and Boot Camp does not exist at all on M1, M2, M3, M4, or M5 Apple Silicon Macs.</li>
+    <li><strong>Parallels Desktop is an officially validated hypervisor:</strong> SOLIDWORKS validates recent releases on Parallels Desktop (for example, SOLIDWORKS 2026 on Parallels Desktop 26.0.1 and SOLIDWORKS 2025 on Parallels Desktop 20.2.0), and <a href="https://support.microsoft.com/en-us/windows/options-for-using-windows-11-with-mac-computers-with-apple-m1-m2-and-m3-chips-cd15fd62-9b34-4b78-b999-ee62b87fc4fe" target="_blank" rel="noopener">Microsoft documents Windows 11 on Arm</a> running via Parallels on Apple Silicon Macs.</li>
+    <li><strong>The real catch with Parallels:</strong> Memory must be split between macOS and Windows. SOLIDWORKS asks for <strong>16GB RAM minimum and 32GB recommended</strong>. On a 16GB MacBook, giving 8GB to Windows leaves macOS tight; on an 8GB MacBook, it will stutter and swap to SSD. Also, modules like <strong>SOLIDWORKS Composer</strong> are not supported in virtual machines, and OpenGL graphics translation has known limitations (<a href="https://kb.parallels.com/36487" target="_blank" rel="noopener">Parallels KB 36487</a>).</li>
+  </ul>
+
+  <h2>Your 3 options compared</h2>
+  <table>
+    <thead><tr><th>Option</th><th>Best if...</th><th>Main trade-offs</th></tr></thead>
+    <tbody>
+      <tr><td>Buy / switch to a Windows laptop</td><td>You haven't bought yet, or you're inside the return window</td><td>Runs SolidWorks, ANSYS, and Revit natively with zero VM setup; heavier and shorter battery than a MacBook Air</td></tr>
+      <tr><td>Run Parallels Desktop on your MacBook</td><td>You already own a 24GB–32GB+ RAM MacBook with 1TB SSD</td><td>Extra yearly cost for Parallels + Windows license; lower GPU headroom for big assemblies or thermal simulation</td></tr>
+      <tr><td>Campus CAD labs / Remote Desktop</td><td>You own an 8GB or 16GB MacBook past its return window</td><td>Free, full workstation performance, but requires internet or walking to a lab before deadlines</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Mistakes to avoid before buying</h2>
+  <ol>
+    <li><strong>Buying an 8GB or 256GB MacBook for engineering:</strong> Even if you only plan to do light assignments in Parallels, Windows 11 plus SolidWorks easily eats 60GB–90GB of disk space and struggles without at least 16GB–24GB of unified memory.</li>
+    <li><strong>Buying a thin Windows ultrabook with integrated graphics only:</strong> Switching from Mac to Windows only solves half the problem if the Windows laptop lacks a dedicated GPU; complex 3D assemblies still lag on entry integrated graphics.</li>
+    <li><strong>Waiting past the 14-day return window to test your department software:</strong> Download your syllabus software list in week one and test opening a sample assembly before your return period closes.</li>
+  </ol>
+
+  <!-- LAHIRU: add real quotes/experience from engineering classmates here -->
+
+  <h2>What to buy instead (Windows engineering picks)</h2>
+  <p>For Mechanical, Civil, or Aerospace students who want SolidWorks to run cleanly for all four years, aim for: <strong>Windows 11, an 8-core Ryzen 7 or Core i7/Ultra 7, 16GB–32GB RAM (ideally upgradeable), RTX 5060 or better graphics, and a 1TB NVMe SSD.</strong></p>
+
+  <div class="warn">
+    <strong>Price note:</strong> Tier ranges below are general US market estimates (checked December 2026), not live Amazon prices. Click any retailer button to see today's actual price.
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <span class="k">Budget tier (typical market range: ~$900–$1,500)</span>
+      <h3>ASUS TUF Gaming A15</h3>
+      <p>Entry RTX graphics, solid cooling, and upgradeable RAM/storage for student SolidWorks assemblies.</p>
+      <div class="shops">
+        <a class="amz" href="https://www.amazon.com/s?k=ASUS+TUF+Gaming+A15+laptop&tag=rigmatch-20" target="_blank" rel="sponsored noopener">View on Amazon</a>
+        <a href="https://www.bestbuy.com/site/searchpage.jsp?st=ASUS+TUF+Gaming+A15+laptop" target="_blank" rel="sponsored noopener">Best Buy</a>
+        <a href="https://www.newegg.com/p/pl?d=ASUS+TUF+Gaming+A15+laptop" target="_blank" rel="sponsored noopener">Newegg</a>
+      </div>
+    </div>
+    <div class="card">
+      <span class="k">Budget / Mid tier (typical market range: ~$1,150–$1,500)</span>
+      <h3>Lenovo LOQ 15</h3>
+      <p>Clean, understated look for lecture halls with an RTX 5050/5060 GPU and comfortable keyboard.</p>
+      <div class="shops">
+        <a class="amz" href="https://www.amazon.com/s?k=Lenovo+LOQ+15+laptop&tag=rigmatch-20" target="_blank" rel="sponsored noopener">View on Amazon</a>
+        <a href="https://www.bestbuy.com/site/searchpage.jsp?st=Lenovo+LOQ+15+laptop" target="_blank" rel="sponsored noopener">Best Buy</a>
+        <a href="https://www.newegg.com/p/pl?d=Lenovo+LOQ+15+laptop" target="_blank" rel="sponsored noopener">Newegg</a>
+      </div>
+    </div>
+    <div class="card">
+      <span class="k">Mid-range tier (typical market range: ~$1,400–$1,700)</span>
+      <h3>Lenovo Legion 5 (32GB / RTX 5070)</h3>
+      <p>Handles multi-part SolidWorks assemblies, ANSYS Student meshing, and MATLAB without thermal throttling.</p>
+      <div class="shops">
+        <a class="amz" href="https://www.amazon.com/s?k=Lenovo+Legion+5+laptop&tag=rigmatch-20" target="_blank" rel="sponsored noopener">View on Amazon</a>
+        <a href="https://www.bestbuy.com/site/searchpage.jsp?st=Lenovo+Legion+5+laptop" target="_blank" rel="sponsored noopener">Best Buy</a>
+        <a href="https://www.walmart.com/search?q=Lenovo+Legion+5+laptop" target="_blank" rel="sponsored noopener">Walmart</a>
+      </div>
+    </div>
+  </div>
+
+  <p><a class="cta" href="/#mechanical-engineering">Open Mechanical Engineering in the RigMatch Finder</a></p>
+
+  <h2>Frequently asked questions</h2>
+  <details>
+    <summary>Does SolidWorks have a native Mac version?</summary>
+    <p>No. SOLIDWORKS runs natively only on 64-bit Windows 10 and Windows 11. On macOS, you must run Windows inside Parallels Desktop or connect to a Windows computer.</p>
+  </details>
+  <details>
+    <summary>Can I use Boot Camp on an M1, M2, M3, M4, or M5 MacBook?</summary>
+    <p>No. Boot Camp only existed on older Intel Macs and is explicitly listed as unsupported by SOLIDWORKS.</p>
+  </details>
+  <details>
+    <summary>Is 16GB RAM enough to run SolidWorks in Parallels?</summary>
+    <p>It works for basic single parts if you close other apps, because SOLIDWORKS requires 16GB minimum. However, because macOS and Windows share that 16GB simultaneously, 24GB or 32GB unified memory is far more reliable.</p>
+  </details>
+  <details>
+    <summary>Do engineering students need a dedicated graphics card?</summary>
+    <p>Yes for Mechanical, Civil, and Architecture degrees using SolidWorks, Revit, or ANSYS. Integrated graphics slow down quickly when rotating shaded 3D assemblies.</p>
+  </details>
+  <details>
+    <summary>What if I already own a MacBook and cannot return it?</summary>
+    <p>Check your engineering department's remote desktop (Citrix/VMware Horizon) or campus CAD labs before paying for Parallels. Many students keep their MacBook for notes and coding, and use campus labs for heavy CAD exports.</p>
+  </details>
+
+  <p class="fine">Related pages: <a href="/#mechanical-engineering">Mechanical Engineering Finder</a> · <a href="/#civil-engineering">Civil Engineering Finder</a> · <a href="/about/">About RigMatch</a> · <a href="/affiliate-disclosure/">Affiliate Disclosure</a>. As an Amazon Associate, RigMatch earns from qualifying purchases at no extra cost to you.</p>
+</div></main>
+
+<footer><div class="wrap">
+  <span>RigMatch — Independent computer recommendations</span>
+  <div style="display:flex;gap:16px;flex-wrap:wrap"><a href="/">Finder</a><a href="/about/">About</a><a href="/privacy/">Privacy Policy</a><a href="/contact/">Contact</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a></div>
+</div></footer>
+</body>
+</html>
