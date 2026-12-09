@@ -1,5 +1,4 @@
-# RigMatch
 User-agent: *
 Allow: /
 
-Sitemap: https://rigmatch.pages.dev/sitemap.xml
+Sitemap: https://rigmatch.tech/sitemap.xml
