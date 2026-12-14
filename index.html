@@ -64,7 +64,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 </style>
 <header class="top"><div class="wrap">
   <a class="logo" href="#finder"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="13" rx="2" stroke="#4c8dff" stroke-width="2"/><path d="M8 21h8M12 17v4" stroke="#e9ecef" stroke-width="2" stroke-linecap="round"/><path d="M7 12l3-3 2 2 4-4" stroke="#e9ecef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>RigMatch</a>
-  <nav><a href="#finder">Finder</a><a href="#method">How we choose</a><a href="#guide">Spec basics</a><a href="#about">About</a></nav>
+  <nav><a href="#finder">Finder</a><a href="#checker">Can it run?</a><a href="#guides">Guides</a><a href="#method">How we choose</a><a href="#about">About</a></nav>
   <span class="upd">Prices checked 10 Dec 2026</span>
 </div></header>
 
@@ -207,6 +207,20 @@ table.sw{width:100%;border-collapse:collapse;font-size:14.5px}
 .sw th,.sw td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line)}
 .sw th{font-size:12px;color:var(--dim);font-weight:500}.sw td:first-child{font-weight:600}.sw td:last-child{white-space:nowrap}
 .fine{font-size:13px;color:var(--dim);margin:16px 0 0}
+.rtop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.sharebtn{padding:7px 12px;border-radius:8px;border:1px solid var(--line2);background:var(--s2);color:var(--soft);font-size:13px;font-weight:500;cursor:pointer;white-space:nowrap}
+.sharebtn:hover{border-color:var(--acc);color:var(--ink)}
+.ckbox{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:20px}
+.ckgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));gap:14px;margin-bottom:16px}
+.ckfield label{display:block;font-size:12px;color:var(--dim);font-weight:500;margin-bottom:6px}
+.ckfield select{width:100%;height:40px;padding:0 10px;border-radius:8px;border:1px solid var(--line2);background:var(--s2);color:var(--ink);font:inherit;font-size:14px}
+.ckverdict{background:var(--s2);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:10px;padding:16px;display:grid;gap:8px}
+.ckverdict .st{font-size:13px}
+.ckverdict h3{font-size:17px}
+.ckverdict p{margin:0;color:var(--soft);font-size:14.5px}
+.cklinks{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:4px}
+.cklinks a{font-size:13.5px;color:var(--acc);text-decoration:none;font-weight:500}
+.cklinks a:hover{text-decoration:underline}
 @media(max-width:700px){.sheet{grid-template-columns:repeat(2,minmax(0,1fr))}.sheet div{border-bottom:1px solid var(--line)}.sheet .key{grid-column:1/-1}.tiers{grid-template-columns:minmax(0,1fr)}.tier{border-right:0;border-bottom:1px solid var(--line)}}
 </style>
 <section class="res" aria-live="polite">
@@ -224,10 +238,25 @@ table.sw{width:100%;border-collapse:collapse;font-size:14.5px}
   <div class="cols">
     <div><span>Engineering &amp; CAD</span><h3><a href="/answers/can-a-macbook-run-solidworks/">Can a MacBook run SolidWorks?</a></h3><p>Why SolidWorks has no native Mac app, Parallels Desktop RAM and storage limits, and Windows RTX laptop options.</p></div>
     <div><span>About RigMatch</span><h3><a href="/about/">How we pick computers</a></h3><p>Software requirements first, honest trade-offs, and market price estimates without fake ratings.</p></div>
-      <div><span>Student Guide</span><h3><a href="/best-computer-for/cybersecurity-student/">Best Laptops for Cybersecurity Students</a></h3><p>Why 16GB soldered RAM chokes on Kali and Windows VMs, and which 32GB or upgradeable laptops handle virtualization labs.</p></div>
-      <div><span>Student Guide</span><h3><a href="/answers/8gb-vs-16gb-vs-32gb-ram-student-laptop/">8GB vs 16GB vs 32GB RAM for Students</a></h3><p>Find out whether 8GB, 16GB, or 32GB of RAM fits your major so you never overpay or get stuck with a slow laptop.</p></div>
-      <div><span>Student Guide</span><h3><a href="/answers/is-a-gaming-laptop-a-good-idea-for-college/">Is a Gaming Laptop Good for College?</a></h3><p>An honest look at battery life, fan noise, weight, and whether a gaming laptop makes sense on campus.</p></div>
-      <div><span>Creator Guide</span><h3><a href="/best-computer-for/creator/">Best Computer for Creators &amp; Video Editors</a></h3><p>Stop 4K timeline lag with the right RAM, hardware media encoders, fast NVMe storage, and proxy workflows for YouTube.</p></div>
+    <div><span>Student Guide</span><h3><a href="/best-computer-for/cybersecurity-student/">Best Laptops for Cybersecurity Students</a></h3><p>Why 16GB soldered RAM chokes on Kali and Windows VMs, and which 32GB or upgradeable laptops handle virtualization labs.</p></div>
+    <div><span>Student Guide</span><h3><a href="/answers/8gb-vs-16gb-vs-32gb-ram-student-laptop/">8GB vs 16GB vs 32GB RAM for Students</a></h3><p>Find out whether 8GB, 16GB, or 32GB of RAM fits your major so you never overpay or get stuck with a slow laptop.</p></div>
+    <div><span>Student Guide</span><h3><a href="/answers/is-a-gaming-laptop-a-good-idea-for-college/">Is a Gaming Laptop Good for College?</a></h3><p>An honest look at battery life, fan noise, weight, and whether a gaming laptop makes sense on campus.</p></div>
+    <div><span>Creator Guide</span><h3><a href="/best-computer-for/creator/">Best Computer for Creators &amp; Video Editors</a></h3><p>Stop 4K timeline lag with the right RAM, hardware media encoders, fast NVMe storage, and proxy workflows for YouTube.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="checker"><div class="wrap">
+  <h2>Can my current laptop run it?</h2>
+  <p>Pick what you need your computer to do and enter your specs for an instant compatibility check — great for testing a laptop you already own or sharing with friends.</p>
+  <div class="ckbox">
+    <div class="ckgrid">
+      <div class="ckfield"><label for="ckTask">Main task or major</label><select id="ckTask"><option value="cad">SolidWorks / 3D CAD</option><option value="cyber">Cybersecurity VMs (Kali + Windows)</option><option value="code">Computer Science &amp; Docker</option><option value="video">4K Video Editing (Premiere / Resolve)</option><option value="game">Modern PC Gaming</option><option value="study">Classes, Docs &amp; Web Browsing</option></select></div>
+      <div class="ckfield"><label for="ckOs">Operating system</label><select id="ckOs"><option value="win">Windows 11</option><option value="mac">MacBook (Apple Silicon M1–M5)</option></select></div>
+      <div class="ckfield"><label for="ckRam">Memory (RAM)</label><select id="ckRam"><option value="8">8 GB</option><option value="16" selected>16 GB</option><option value="32">24–32 GB+</option></select></div>
+      <div class="ckfield"><label for="ckGpu">Graphics</label><select id="ckGpu"><option value="igpu">Integrated (CPU / Apple GPU)</option><option value="entry">Entry GPU (RTX 2050 / 3050 / 4050)</option><option value="mid">Dedicated GPU (RTX 4060 / 5060+)</option></select></div>
+      <div class="ckfield"><label for="ckSsd">SSD storage</label><select id="ckSsd"><option value="256">256 GB</option><option value="512" selected>512 GB</option><option value="1000">1 TB or more</option></select></div>
+    </div>
+    <div class="ckverdict" id="ckout" aria-live="polite"></div>
   </div>
 </div></section>
 
@@ -403,7 +432,13 @@ const deskTier=(cls,t)=>{const d=C[cls].desk[t];if(d.full)return {full:d.full,p:
 
 let st={g:'stu',p:'computer-science',b:[600,1500],tab:'lap',tier:null,q:'',part:'Processor'};
 try{const s=JSON.parse(localStorage.getItem('rigmatch3')||'{}');if(P.some(x=>x.id===s.p)){st.p=s.p;st.g=P.find(x=>x.id===s.p).g}if(Array.isArray(s.b)&&s.b.length===2)st.b=s.b}catch(e){}
-const h0=location.hash.slice(1);if(P.some(x=>x.id===h0)){st.p=h0;st.g=P.find(x=>x.id===h0).g}
+function applyHash(){
+ const raw=location.hash.slice(1);if(!raw)return;
+ const [idPart,...rest]=raw.split('&');
+ const p=P.find(x=>x.id===idPart);if(p){st.p=p.id;st.g=p.g;st.tier=null}
+ rest.forEach(kv=>{const [k,v]=kv.split('=');if(k==='b'&&v){const m=v.split('-').map(Number);if(m.length===2&&m[0]>=200&&m[1]<=5000&&m[0]<m[1])st.b=m}else if(k==='t'&&['lap','desk','acc','sw'].includes(v))st.tab=v});
+}
+applyHash();
 const save=()=>{try{localStorage.setItem('rigmatch3',JSON.stringify({p:st.p,b:st.b}))}catch(e){}};
 const fit=p=>p[0]>st.b[1]?['#f5a524','Above your budget']:p[1]>st.b[1]?['#e6c34a','Partly in budget']:p[1]<st.b[0]?['#4c8dff','Below your range']:['#3ecf8e','Within budget'];
 const best=list=>{let t=0;list.forEach((x,i)=>{if((x.p[0]+x.p[1])/2<=st.b[1])t=i});return t};
@@ -447,7 +482,7 @@ function runBuildAnim(rows){
 }
 function drawResult(){
  const p=P.find(x=>x.id===st.p),c=C[p.c];
- $('rhead').innerHTML=`<div class="crumb">${esc(GROUPS[p.g].n)} · ${esc(GROUPS[p.g].sub)}</div><h2>Best computers for ${esc(p.n)}</h2><p>${esc(p.why)}</p><dl class="sheet">${['Processor','Memory','Graphics','Storage'].map((k,i)=>`<div><dt>${k}</dt><dd>${esc(c.min[i])}</dd></div>`).join('')}<div class="key"><dt>Most important</dt><dd>${esc(c.min[4])}</dd></div></dl>`;
+ $('rhead').innerHTML=`<div class="rtop"><div><div class="crumb">${esc(GROUPS[p.g].n)} · ${esc(GROUPS[p.g].sub)}</div><h2>Best computers for ${esc(p.n)}</h2></div><button type="button" class="sharebtn" id="sharebtn">Share build link</button></div><p>${esc(p.why)}</p><dl class="sheet">${['Processor','Memory','Graphics','Storage'].map((k,i)=>`<div><dt>${k}</dt><dd>${esc(c.min[i])}</dd></div>`).join('')}<div class="key"><dt>Most important</dt><dd>${esc(c.min[4])}</dd></div></dl>`;
  $('tabs').innerHTML=[['lap','Laptops'],['desk','Desktop build'],['acc','Accessories'],['sw','Software']].map(([k,l])=>`<button type="button" role="tab" data-tab="${k}" aria-selected="${k===st.tab}">${l}</button>`).join('');
  let o='';
  if(st.tab==='lap'||st.tab==='desk'){
@@ -474,7 +509,59 @@ $('presets').innerHTML=PRE.map(([l],i)=>`<button type="button" data-pre="${i}">$
 $('presets').addEventListener('click',e=>{const b=e.target.closest('[data-pre]');if(b)setB(...PRE[+b.dataset.pre][1])});
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b)return;st.tab=b.dataset.tab;st.tier=null;drawResult()});
 $('panel').addEventListener('click',e=>{const b=e.target.closest('[data-tier]');if(b){if(animTimer){clearInterval(animTimer);animTimer=null}st.tier=+b.dataset.tier;drawResult();return}if(e.target.closest('a'))return;if(st.tab!=='desk')return;const p=P.find(x=>x.id===st.p),L=[0,1,2].map(t=>deskTier(p.c,t)),T=L[st.tier??best(L)];if(!T.rows||!T.rows.length)return;if(e.target.closest('#pcanim')){runBuildAnim(T.rows);return}const pEl=e.target.closest('[data-part],[data-partbtn],[data-partcard]');if(pEl){if(animTimer){clearInterval(animTimer);animTimer=null}selectPart(pEl.dataset.part||pEl.dataset.partbtn||pEl.dataset.partcard,T.rows)}});
-window.addEventListener('hashchange',()=>{const id=location.hash.slice(1),p=P.find(x=>x.id===id);if(p){st.p=id;st.g=p.g;st.tier=null;all();$('finder').scrollIntoView()}});
+function drawChecker(){
+ const task=$('ckTask').value,os=$('ckOs').value,ram=+$('ckRam').value,gpu=$('ckGpu').value,ssd=+$('ckSsd').value;
+ let col='#3ecf8e',stTxt='Ready to run',head='',msg='',guide='/answers/8gb-vs-16gb-vs-32gb-ram-student-laptop/',gLbl='Read our RAM guide',prof='computer-science';
+ if(task==='cad'){
+  guide='/answers/can-a-macbook-run-solidworks/';gLbl='Read MacBook & SolidWorks guide';prof='mechanical-engineering';
+  if(os==='mac'){
+   col=ram>=32&&ssd>=1000?'#e6c34a':'#f5a524';
+   stTxt=ram>=32&&ssd>=1000?'Workaround only (Parallels)':'MacBook compatibility gap';
+   head='SOLIDWORKS does not run natively on macOS';
+   msg=ram<24||ssd<512?'Running Windows 11 + SOLIDWORKS inside Parallels splits your memory and fills a 256–512GB drive quickly. Plan to use campus CAD labs or switch to a Windows RTX laptop.':'Your 24–32GB RAM and storage can handle Parallels Desktop for coursework, though virtualized graphics lack certified Windows CAD drivers.';
+  }else if(ram<16||gpu==='igpu'){
+   col='#f5a524';stTxt='Missing dedicated CAD GPU / RAM';head='Integrated graphics or 8GB RAM will struggle in 3D CAD';
+   msg='SOLIDWORKS requires 16GB RAM minimum (32GB recommended) and runs far more smoothly with a discrete NVIDIA RTX GPU than integrated graphics.';
+  }else{
+   col=ram>=32&&gpu==='mid'?'#3ecf8e':'#e6c34a';
+   stTxt=ram>=32&&gpu==='mid'?'Great for 4 years of CAD':'Meets student minimums';
+   head=ram>=32&&gpu==='mid'?'Good Windows CAD setup':'Works for entry assemblies; watch RAM and storage';
+   msg=ram<32?'16GB works for early classes, while complex assemblies benefit from upgrading to 32GB later. Keep at least 512GB–1TB NVMe space for CAD models.':'Windows 11 + 32GB RAM + RTX graphics fits Mechanical and Civil Engineering CAD workloads cleanly.';
+  }
+ }else if(task==='cyber'){
+  guide='/best-computer-for/cybersecurity-student/';gLbl='Read Cybersecurity Laptop guide';prof='cyber-security';
+  if(ram<16){col='#f5a524';stTxt='Too tight for VMs';head='8GB RAM will freeze when running virtual machines';msg='Running your main OS plus Kali Linux and a Windows target VM at once will hit out-of-memory stalls on 8GB.';}
+  else if(ram===16){col='#e6c34a';stTxt='Tight on multi-VM labs';head='16GB works for 1 VM, tight for simultaneous Kali + Windows labs';msg='Check whether your 16GB laptop lets you upgrade RAM slots later. Also note 256GB SSD fills quickly once you store multiple VM disk images.';}
+  else if(ssd<512){col='#e6c34a';stTxt='Storage bottleneck';head='Great RAM, but 256GB SSD is tight for VM snapshots';msg='Virtual machine disk images take dozens of gigabytes each. Plan on 512GB–1TB storage or a fast external NVMe SSD.';}
+  else{col='#3ecf8e';stTxt='Strong lab setup';head='Well-matched for running simultaneous security VMs';msg='24–32GB+ RAM and >=512GB SSD give plenty of headroom for Kali Linux, Windows targets, and lab snapshots.';}
+ }else if(task==='video'){
+  guide='/best-computer-for/creator/';gLbl='Read Creator & Video Editing guide';prof='youtuber';
+  if(ram<16||ssd<512){col='#f5a524';stTxt='Timeline & storage bottleneck';head='Expect timeline lag on 4K footage';msg='8GB RAM and 256GB SSD run out fast with 4K caches and exports. Aim for 16–32GB RAM and 1TB+ NVMe SSD (or edit using 1080p proxies).';}
+  else if(ram<32||gpu==='igpu'){col='#e6c34a';stTxt='Good for 1080p / proxy 4K';head='Solid for 1080p editing; 4K heavy effects want more headroom';msg=os==='mac'?'Apple Silicon media engines handle ProRes/H.265 smoothly, though 16GB RAM gets tight with layered timelines.':'16GB and integrated/entry graphics handle 1080p cleanly; complex 4K color grading and effects benefit from 32GB RAM and RTX 4060/5060+.';}
+  else{col='#3ecf8e';stTxt='Creator-ready';head='Built for smooth 4K timelines and fast exports';msg='24–32GB+ RAM paired with hardware video encoders and fast NVMe storage gives you smooth playback and quick renders.';}
+ }else if(task==='game'){
+  guide='/answers/is-a-gaming-laptop-a-good-idea-for-college/';gLbl='Read Gaming Laptop for College guide';prof='esports';
+  if(os==='mac'){col='#f5a524';stTxt='Limited game support';head='Many popular PC & anti-cheat games skip macOS';msg='MacBooks handle select native titles well, while competitive shooters, anti-cheat multiplayer games, and PC libraries run natively on Windows.';}
+  else if(gpu==='igpu'||ram<16){col='#f5a524';stTxt='Graphics / RAM bottleneck';head='Integrated graphics or 8GB limits modern games to low settings';msg='Modern 1080p/1440p games expect 16GB RAM and a dedicated GPU (RTX 4050/5060 or better) plus 512GB–1TB storage.';}
+  else{col=gpu==='mid'?'#3ecf8e':'#e6c34a';stTxt=gpu==='mid'?'1080p/1440p ready':'1080p entry gaming';head=gpu==='mid'?'Great balance for modern PC gaming':'Runs esports and modern games at 1080p medium–high';msg='Pair >=512GB–1TB SSD with a dedicated RTX GPU so large game installs and modern textures fit comfortably.';}
+ }else if(task==='code'){
+  prof='computer-science';
+  if(ram<16){col='#f5a524';stTxt='Upgrade or avoid 8GB';head='8GB chokes once Docker, an IDE, and browser tabs run together';msg='16GB RAM is the minimum sweet spot for Computer Science; 256GB SSD also fills fast once SDKs and containers build up.';}
+  else if(ssd<512){col='#e6c34a';stTxt='Tight storage';head='16GB+ RAM is great, but 256GB fills up quickly';msg='Docker images, Xcode/Android Studio, and local databases eat space fast — aim for 512GB+ if you can.';}
+  else{col='#3ecf8e';stTxt='CS-ready';head='Comfortable for all 4 years of Computer Science';msg=(os==='mac'?'macOS runs UNIX/Docker tools cleanly; just verify no upper-year Windows-only courses require a VM.':'Windows 11 + WSL2 with 16GB+ RAM and 512GB+ SSD handles IDEs, containers, and compilation smoothly.');}
+ }else{
+  prof='remote-worker';
+  if(ram<16){col='#e6c34a';stTxt='Basic web only';head='Works for light docs today, may feel tight with many video calls & tabs';msg='8GB handles single tasks, while 16GB keeps video calls, spreadsheets, and 20+ browser tabs smooth for 4 years.';}
+  else{col='#3ecf8e';stTxt='Great everyday fit';head='More than enough speed for classes, documents, and calls';msg='16GB+ RAM and NVMe SSD storage will stay snappy for years of study and remote work.';}
+ }
+ $('ckout').style.borderLeftColor=col;
+ $('ckout').innerHTML=`<span class="st" style="--c:${col}">${esc(stTxt)}</span><h3>${esc(head)}</h3><p>${esc(msg)}</p><div class="cklinks"><a href="${guide}">${esc(gLbl)} →</a><a href="#${prof}" data-jump="${prof}">Open matching Finder picks</a><button type="button" class="sharebtn" id="ckshare">Copy checker link</button></div>`;
+}
+['ckTask','ckOs','ckRam','ckGpu','ckSsd'].forEach(id=>$(id).addEventListener('change',drawChecker));
+$('ckout').addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j){const p=P.find(x=>x.id===j.dataset.jump);if(p){st.p=p.id;st.g=p.g;st.tier=null;save();all()}}else if(e.target.closest('#ckshare')){const u='https://rigmatch.tech/#checker';if(navigator.clipboard)navigator.clipboard.writeText(u).catch(()=>{});e.target.textContent='Copied link!'}});
+$('rhead').addEventListener('click',e=>{const b=e.target.closest('#sharebtn');if(!b)return;const h=`#${st.p}&b=${st.b[0]}-${st.b[1]}&t=${st.tab}`;history.replaceState(null,'',h);const u='https://rigmatch.tech/'+h;if(navigator.clipboard)navigator.clipboard.writeText(u).catch(()=>{});b.textContent='Copied link!';setTimeout(()=>{b.textContent='Share build link'},1800)});
+window.addEventListener('hashchange',()=>{applyHash();all();if(location.hash&&!location.hash.startsWith('#checker'))$('finder').scrollIntoView()});
+drawChecker();
 all();
 }
 </script>
