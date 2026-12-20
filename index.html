@@ -7,6 +7,8 @@
 <meta name="description" content="Computer recommendations for your degree, job and budget: laptops, desktop builds, accessories and software with typical US market estimates.">
 <link rel="canonical" href="https://rigmatch.tech/">
 <meta name="msvalidate.01" content="2D933E661B9840AA6BEC333FFC31FDB0">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:title" content="RigMatch — Computer Finder">
 <meta property="og:description" content="Computer recommendations for your degree, job and budget: laptops, desktop builds, accessories and software.">
 <meta property="og:type" content="website">
@@ -431,8 +433,8 @@ const P=[
 ['remote-worker','home','Remote worker','biz','All-day calls and multitasking. A great webcam, mic and second monitor matter most.','Zoom / Teams|Meetings|Free;Slack|Team chat|Free;Notion|Docs|Free;Microsoft 365|Office|Paid']
 ].map(([id,g,n,c,why,sw])=>({id,g,n,c,why,sw:sw.split(';').map(x=>x.split('|'))}));
 const models=s=>s.split(';').map(x=>{const i=x.lastIndexOf(':');const [a,b]=x.slice(i+1).split('-').map(Number);return {n:x.slice(0,i),p:[a,b]}});
-const lapTier=(cls,t)=>{const [cfg,ms]=C[cls].lap[t];const m=models(ms);return {cfg,m,p:[Math.min(...m.map(x=>x.p[0])),Math.max(...m.map(x=>x.p[1]))]}};
-const deskTier=(cls,t)=>{const d=C[cls].desk[t];if(d.full)return {full:d.full,p:d.p,rows:[]};const rows=d.map((v,i)=>[PK[i],v,PART[v]]);rows.push(['Motherboard',t===2?'X870 motherboard':'B650 motherboard',PART[t===2?'X870 motherboard':'B650 motherboard']],['Case','Airflow mid-tower case',PART['Airflow mid-tower case']]);return {rows,p:[rows.reduce((s,r)=>s+r[2][0],0),rows.reduce((s,r)=>s+r[2][1],0)]}};
+const lapTier=(cls,t)=>{const [cfg,ms]=C[cls].lap[t];const m=models(ms);return {cfg,m,p:[Math.min(...m.map(x=>x.p[0])),Math.max(...m.map(x=>x.p[1]))]}}; 
+const deskTier=(cls,t)=>{const d=C[cls].desk[t];if(d.full)return {full:d.full,p:d.p,rows:[]};const rows=d.map((v,i)=>[PK[i],v,PART[v]]);rows.push(['Motherboard',t===2?'X870 motherboard':'B650 motherboard',PART[t===2?'X870 motherboard':'B650 motherboard']],['Case','Airflow mid-tower case',PART['Airflow mid-tower case']]);return {rows,p:[rows.reduce((s,r)=>s+r[2][0],0),rows.reduce((s,r)=>s+r[2][1],0)]}}; 
 
 let st={g:'stu',p:'computer-science',b:[600,1500],tab:'lap',tier:null,q:'',part:'Processor'};
 try{const s=JSON.parse(localStorage.getItem('rigmatch3')||'{}');if(P.some(x=>x.id===s.p)){st.p=s.p;st.g=P.find(x=>x.id===s.p).g}if(Array.isArray(s.b)&&s.b.length===2)st.b=s.b}catch(e){}
